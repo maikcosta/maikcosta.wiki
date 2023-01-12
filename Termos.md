@@ -1,0 +1,1 @@
+Nesta seção tenho como objetivo publicar todos os termos que aprendi ou escutei ao longo da minha jornada no mundo tech!
